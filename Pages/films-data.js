@@ -3,6 +3,31 @@
 (function () {
   window.FILMS = [
     {
+      slug: 'deep-dust',
+      detailPage: 'films/deep-dust.html',
+      title: 'Deep Dust',
+      year: 'In Production',
+      type: 'Documentary',
+      client: 'North Forty',
+      role: 'Co-Director · Science Producer',
+      tagline: 'Working Title',
+      image: '/images/film/deep-dust-cover.jpg',
+      imagePosition: 'center',
+      watchUrl: 'https://vimeo.com/1228993050/abbcbd0414',
+      watchLabel: 'Watch Teaser',
+      embedUrl: 'https://player.vimeo.com/video/1228993050?h=abbcbd0414',
+      credits: [
+        { label: 'Co-Director · Science Producer', name: 'Ethan C. Parrish, Ph.D.' },
+        { label: 'Producer', name: 'Jeff Ostenson' },
+        { label: 'Director of Photography', name: 'Charles Atkinson' },
+        { label: 'Editor', name: 'Skylar Wagner' },
+        { label: 'Production', name: 'North Forty Productions', url: 'https://hellonorthforty.com/' },
+        { label: 'Producing Partner', name: 'Amiable Consulting' },
+        { label: 'Featuring', name: 'Dr. Lynn Soreghan · University of Oklahoma' },
+        { label: 'Science Funding', name: 'National Science Foundation · International Continental Scientific Drilling Program' }
+      ]
+    },
+    {
       slug: 'death-of-a-glacier',
       detailPage: 'films/death-of-a-glacier.html',
       title: 'Death of a Glacier',
@@ -195,6 +220,7 @@
   ];
 
   window.WRM_DESC = {
+    "Deep Dust":                    "Beneath western Oklahoma lies what may be the thickest deposit of ancient windblown dust on Earth. A geologist, a drilling crew, and a team of students bring fifty million years of it to the surface.",
     "What's in a Name?":            "On the Wind River Reservation in central Wyoming, a paleontologist works alongside Eastern Shoshone Elders and students to name newly discovered fossils — a multi-generational collaboration that asks Western science to honor the Indigenous land and language it has long overlooked.",
     "Death of a Glacier":           "High in the Bolivian Andes, the scientists who study the disappearing glaciers, alongside the community whose water depends on their meltwater, confront what is being lost.",
     "Death of a Glacier - Iceland": "At the edge of a retreating glacier, two Earth scientists and a concert violinist attempt what data alone cannot — inviting you to grieve what ice remembers.",
@@ -202,6 +228,7 @@
   };
 
   window.DETAIL_DESCS = {
+    "Deep Dust":                    "Ninety years ago, the wind lifted Oklahoma's topsoil and carried it as far as the Atlantic. Three hundred million years earlier, the wind did the same thing, and that time the dust stayed. Beneath the western half of the state lies what may be the thickest deposit of ancient windblown dust on the planet, a record of the atmosphere spanning the Permian Period, roughly 300 to 250 million years ago. In 2026, Dr. Lynn Soreghan of the University of Oklahoma and an international science team set out to read it, drilling the deepest core ever taken in Oklahoma. The Permian opens with the collapse of an ice age and closes with the largest mass extinction in Earth history. Because dust is the only sediment that records the atmosphere directly, the core may show how climate and life behaved on the way into and out of both. Deep Dust follows the scientists, drillers, and students who brought that record to the surface, and asks why so few Oklahomans ever learn it is there. The film is in production, with the core opened in Minnesota in 2027.",
     "What's in a Name?":            "\"What's in a Name?\" highlights the development of a partnership between paleontologist Dr. Dave Lovelace and the Wind River Reservation community that led to the naming of three new paleontological taxa via multi-generational collaboration between tribal Elders and students. It is a journey that calls for a change in well-entrenched colonial practices throughout the sciences, and specifically to the process of how taxa are commonly named within the science of paleontology.",
     "Death of a Glacier":           "In the Bolivian Andes, the glaciers are vanishing — and with them, the water that sustains the communities below. Death of a Glacier follows a team of climate scientists and the residents of the Zongo Valley as they confront the retreat of ice that has crowned these mountains for millennia. For the families living at the foot of Huayna Potosí, the glacier is drinking water, electricity, livelihood, and memory. For the scientists, it is a record — one that now shows the ice has shrunk past its smallest size in nearly twelve thousand years. Told largely in Spanish by the people closest to the loss, the film moves from why glaciers matter, to what the science reveals, to the harder question of what remains possible. It refuses both denial and despair, insisting that what we still do counts.",
     "Death of a Glacier - Iceland": "Death of a Glacier - Iceland originated as a collaboration between two Earth scientists (Dr. Ethan C. Parrish and Dr. Andrew Jones) and a concert violinist (Sahada Buckley). The goal of the project was twofold: first, the film was created as means of processing and lamenting the inescapably concerning data about our warming planet that geoscientists deal with every day. Second, in contrast to the endless firehose of climate change data unrelentingly sprayed at the public, this film offers an alternative way to hear and hopefully feel the tragic reality of climate change.",
